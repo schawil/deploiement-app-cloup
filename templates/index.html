@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Dynamique Cloud</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 3rem;
+            border-radius: 20px;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            max-width: 500px;
+            width: 90%;
+        }
+        h1 { font-size: 2rem; margin-bottom: 1rem; }
+        p.time { font-size: 1.5rem; font-weight: bold; color: #81d4fa; margin: 10px 0;}
+        
+        /* Style du formulaire */
+        form { margin-top: 25px; }
+        input[type="text"] {
+            padding: 12px;
+            border-radius: 25px;
+            border: none;
+            width: 70%;
+            outline: none;
+            text-align: center;
+            font-size: 1rem;
+        }
+        button {
+            margin-top: 15px;
+            padding: 12px 30px;
+            border-radius: 25px;
+            border: none;
+            background-color: #ff7e5f;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            font-size: 1rem;
+        }
+        button:hover { background-color: #feb47b; transform: scale(1.05);}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>{{ msg }}</h1>
+        
+        <p>Heure du serveur :</p>
+        <p class="time">{{ time }}</p>
+
+        <form method="POST">
+            <input type="text" name="username" placeholder="Entre ton nom ici..." required>
+            <br>
+            <button type="submit">Envoyer au Cloud</button>
+        </form>
+    </div>
+</body>
+</html>
